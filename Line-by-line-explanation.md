@@ -141,6 +141,7 @@ Green	Success
 Light blue	Information
 Orange	Warning
 Red	Danger
+
 A panel typically has two div elements inside it, a panel heading and a panel body.
 
 <div class="panel panel-primary">
